@@ -3,14 +3,14 @@ import pandas as pd
 
 # 1. Establish the historical headcount dataset
 data = {
-    "Company": ["DeepSeek", "OpenAI", "Grok", "Moonshot AI", "Anthropic"],
-    "2019": [10, 100, 2, 2, 5],
-    "2020": [20, 120, 5, 5, 10],
-    "2021": [50, 200, 10, 10, 30],
-    "2022": [100, 375, 20, 20, 80],
-    "2023": [200, 700, 50, 50, 150],
-    "2024": [300, 1200, 100, 100, 300],
-    "2025": [500, 2000, 200, 200, 500],
+    "Company": ["DeepSeek", "OpenAI", "Grok", "Moonshot AI", "Anthropic", "Zhipu AI"],
+    "2019": [10, 100, 2, 2, 5, 10],
+    "2020": [20, 120, 5, 5, 10, 30],
+    "2021": [50, 200, 10, 10, 30, 80],
+    "2022": [100, 375, 20, 20, 80, 150],
+    "2023": [200, 700, 50, 50, 150, 300],
+    "2024": [300, 1200, 100, 100, 300, 500],
+    "2025": [500, 2000, 200, 200, 500, 800],
 }
 engineer_pct = {
     "DeepSeek": 80,
@@ -18,6 +18,7 @@ engineer_pct = {
     "Grok": 80,
     "Moonshot AI": 75,
     "Anthropic": 75,
+    "Zhipu AI": 75,
 }
 
 df = pd.DataFrame(data)
@@ -39,6 +40,7 @@ colors = {
     "Grok": "#000000",
     "Moonshot AI": "#FF4500",
     "Anthropic": "#D19C7C",
+    "Zhipu AI": "#8A2BE2",
 }
 
 # 3. Plot a trendline for each company
