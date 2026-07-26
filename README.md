@@ -33,6 +33,12 @@ Simply run the Python script to execute the calculations, view the interactive p
 python DOGMA-growth.py
 ```
 
+## See Also
+
+- [FAANG-growth](https://github.com/ishandutta2007/FAANG-growth)
+- [BATMAN-growth](https://github.com/ishandutta2007/BATMAN-growth)
+
+
 ## ⭐️ Star History
 <div align="center">
 <a href="https://www.star-history.com/?repos=ishandutta2007%2FDOGMA-growth&type=date&legend=bottom-right">
