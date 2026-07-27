@@ -7,7 +7,7 @@
   <img src="assets/banner.svg" width="100%" alt="DOGMA Growth Banner">
 </p>
 
-This repository analyzes the historical headcount trends for top tech companies (DOGMA(DeepSeek, OpenAI", Grok, Moonshot AI, Anthropic) + Zhipu) between 2019 and 2025. Specifically, it subsets the data to estimate and visualize the number of software engineers at each company.
+This repository analyzes the historical headcount trends for top AI Labs (DOGMA(DeepSeek, OpenAI", Grok, Moonshot AI, Anthropic) + Zhipu) between 2019 and 2025. Specifically, it subsets the data to estimate and visualize the number of software engineers at each company.
 
 ## ✨ Features & Calculations 📊
 - 👩‍💻 **Engineer Subset Data:** Loads historical global headcount data for DeepSeek, OpenAI", Grok, Moonshot AI, Anthropic, and Zhipu AI, and filters for engineers using estimated percentage distributions.
